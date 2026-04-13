@@ -1,0 +1,146 @@
+body {
+    font-family: 'Verdana', 'Helvetica', sans-serif;
+    background-color: #FFF3C7;
+}
+
+.grid_container {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: left;
+}
+
+.pizza-image {
+    height: auto;
+    max-width: 100%;
+    border: solid #008C45 6px;
+    border-radius: 25px;
+}
+
+h2 {
+    font-family:'Lucida Console', 'Courier New', monospace;
+    color: #CD212A;
+    font-size: 30px;
+}
+
+#pizza, #toppings {
+    color: #008C45;
+    font-size: 22px;
+    background-color: white;
+    border: solid #008C45 3px;
+    border-radius: 10px;
+    max-width: 300px;
+    text-align: center;
+}
+
+#toppings_prices {
+    color: #008C45;
+    font-size: 22px;
+    background-color: white;
+    border: solid #008C45 3px;
+    border-radius: 10px;
+    max-width: 100%;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 30px;
+    color: #CD212A;
+    text-align: left;
+    text-decoration: solid;
+}
+
+form {
+    display: grid;
+    background-color: white;
+    border: #008C45 5px solid;
+    border-radius: 20px;
+    max-width: 350px;
+    padding: 50px;
+    margin: 25px;
+}
+
+.submit {
+    width: 300px;
+    height: 60px;
+    background-color: #008C45;
+    color: white;
+    border: solid black 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.8s ease;
+    font-size: 15px;
+    margin: 30px;
+}
+
+.submit:hover {
+    background-color:#00aa55;
+    width: 320px;
+    height: 65px;
+    font-size: 20px;
+}
+
+footer a {
+    color: #CD212A;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+
+footer a:hover {
+    color: #ff000d;
+    font-size: 30px;
+}
+
+.toppings-list {
+    display: grid;
+    background-color: white;
+    border: solid #CD212A 5px;
+    border-radius: 15px;
+    max-width: 300px;
+    margin: 15px;
+    padding: 25px;
+    font-size: 20px;
+}
+
+#business_info {
+    display: grid;
+    background-color: white;
+    border: solid #008C45 5px;
+    border-radius: 10px;
+    max-width: 625px;
+    padding: 5px;
+}
+
+#first_name {
+    border: solid #008C45 3px;
+    border-radius: 5px;
+}
+
+#phone_number {
+    border: solid #7A7A7A 3px;
+    border-radius: 5px;
+}
+
+#delivery_address {
+    border: solid #CD212A 3px;
+    border-radius: 5px;
+}
+
+.text-size {
+    font-size: 23px;
+}
+
+.first_name, .phone_number, .address {
+    font-size: 20px;
+}
+
+#menu_grid{
+    display: grid;
+    background-color: white;
+    border: solid #CD212A 5px;
+    border-radius: 15px;
+    max-width: 100%;
+    margin: 15px;
+    padding: 25px;
+    font-size: 20px;
+    align-content: center;
+}
